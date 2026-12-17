@@ -1,0 +1,7 @@
+cd ~/Desktop/Cogniview AI/backend
+source venv/bin/activate
+uvicorn main:app --port 8000
+
+
+cd ~/Desktop/Cogniview AI/frontend
+npm run dev

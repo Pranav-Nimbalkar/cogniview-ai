@@ -1,0 +1,6 @@
+youtube-transcript-api
+python-dotenv
+requests
+streamlit
+groq
+yt-dlp
